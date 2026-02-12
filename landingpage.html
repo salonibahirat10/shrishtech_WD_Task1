@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Boost Your Productivity</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+        }
+        p {
+            margin-bottom: 1rem;
+        }
+        a {
+            text-decoration: none;
+            color: #007bff;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            margin: 0.5rem;
+        }
+        .cta-button:hover {
+            background-color: #ff5252;
+        }
+        .cta-button:focus {
+            outline: 2px solid #fff;
+            outline-offset: 2px;
+        }
+        .section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+        .features {
+            background-color: white;
+        }
+        .features .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .feature {
+            flex: 1 1 300px;
+            margin: 1rem;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .benefits {
+            background-color: #f0f0f0;
+        }
+        .about {
+            background-color: white;
+        }
+        .final-cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .cta-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+            .features .container {
+                flex-direction: column;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem 0;
+            }
+            .section {
+                padding: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container" style="padding: 1rem 0;">
+            <h1 style="display: inline;">FocusFlow</h1>
+            <a href="#contact" class="cta-button" style="float: right;">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+           <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Boost Your Productivity with FocusFlow</h1>
+                <p>Manage tasks, stay focused, and achieve more in less time.</p>
+                <a href="#signup" class="cta-button">Sign Up Now</a>
+                <a href="#features" class="cta-button">Learn More</a>
+            </div>
+        </section>-
+
+        <!-- Features Section -->
+        <section id="features" class="section features">
+            <div class="container">
+               
+                <div class="feature">
+                    <h3>Task Management</h3>
+                    <p>Organize your tasks with ease and track progress.</p>
+                </div>
+                <div class="feature">
+                    <h3>Focus Timers</h3>
+                    <p>Use built-in timers to maintain deep focus sessions.</p>
+                </div>
+                <div class="feature">
+                    <h3>Analytics</h3>
+                    <p>Get insights into your productivity patterns.</p>
+                </div>
+                <div class="feature">
+                    <h3>Team Collaboration</h3>
+                    <p>Share tasks and projects with your team for seamless collaboration.</p>
+                </div>
+                <div class="feature">
+                    <h3>App Integrations</h3>
+                    <p>Connect with calendars, email, and other tools for a unified workflow.</p>
+                </div>
+                <div class="feature">
+                    <h3>Customizable Dashboards</h3>
+                    <p>Personalize your interface with themes and layouts that suit your style.</p>
+                </div>
+                <div class="feature">
+                    <h3>Smart Reminders</h3>
+                    <p>Set notifications and reminders to never miss a deadline.</p>
+                </div>
+                <div class="feature">
+                    <h3>Goal Tracking</h3>
+                    <p>Set long-term goals and monitor your progress towards them.</p>
+                </div>
+                <div class="feature">
+                    <h3>Offline Access</h3>
+                    <p>Work on your tasks even without an internet connection.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="section benefits">
+            <div class="container">
+                <h2>Why Choose FocusFlow?</h2>
+                <p>Increase efficiency by 30% with our intuitive tools.</p>
+                <p>Available on web, mobile, and desktop for seamless access.</p>
+                <p>Join thousands of users who have transformed their workflows.</p>
+                <a href="#signup" class="cta-button">Get Started Today</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about">
+            <div class="container">
+                <h2>About FocusFlow</h2>
+                <p>FocusFlow is designed by productivity experts to help you stay on track. Our mission is to empower individuals and teams to achieve their goals without burnout.</p>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta">
+            <div class="container">
+                <h2>Ready to Get Focused?</h2>
+                <p>Sign up now and start your journey to better productivity.</p>
+                <a href="#signup" class="cta-button">Sign Up Now</a>
+                <a href="#contact" class="cta-button">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 1rem; background-color: #333; color: white;">
+        <p>&copy; 2026 FocusFlow. All rights reserved.</p>
+    </footer>
+</body>
+</html>
